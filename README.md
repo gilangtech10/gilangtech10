@@ -1,35 +1,48 @@
-### Hi, I'm Gilang 👋
+<a href="https://portfolio-web-os.vercel.app"><img src="assets/header.svg" width="100%" alt="Gilang Ramadhan, Full-Stack Developer in Jakarta, Indonesia"></a>
 
-**Full-Stack Developer in Jakarta, Indonesia.** I build web applications and business systems that solve real operational problems: commerce platforms, ERP workflows and the infrastructure they run on, from the database schema to deployment on Linux.
+<p align="center">
+  <a href="https://portfolio-web-os.vercel.app"><img src="https://img.shields.io/badge/Portfolio-GilangOS-0A84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/gilang-rmdnz"><img src="https://img.shields.io/badge/LinkedIn-gilang--rmdnz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:gramadhan2511@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-30D158?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://portfolio-web-os.vercel.app/resume"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-View-6E7681?style=for-the-badge" alt="Résumé"></a>
+</p>
 
-Before moving into full-stack development I spent years in IT: computer technician, technical product work, and leading an IT division of about six people. That taught me to start from how people actually work.
+I build web applications and business systems that solve real operational problems: commerce platforms, ERP workflows and the infrastructure they run on, from the database schema to deployment on Linux.
 
-🌐 **Portfolio:** [portfolio-web-os.vercel.app](https://portfolio-web-os.vercel.app) &nbsp;·&nbsp; 💼 **LinkedIn:** [in/gilang-rmdnz](https://www.linkedin.com/in/gilang-rmdnz) &nbsp;·&nbsp; ✉️ gramadhan2511@gmail.com
+Before full-stack development I spent six years in IT, from computer technician to leading an IT division of about six people. Years on the warranty desk and the office network taught me to start from how people actually work.
 
----
+### 🛠️ Currently building
 
-#### What I'm working on
+<p>
+<a href="https://portfolio-web-os.vercel.app/work/itech-commerce"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-itech-commerce-dark.svg"><img src="assets/card-itech-commerce-light.svg" width="49%" alt="iTECH Commerce: B2B2C headless commerce platform"></picture></a>
+<a href="https://portfolio-web-os.vercel.app/work/julindo-erp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-julindo-erp-dark.svg"><img src="assets/card-julindo-erp-light.svg" width="49%" alt="Julindo ERP: operations ERP for a logistics company"></picture></a>
+</p>
 
-- **B2B2C commerce platform** for PT Inovasi Teknologi Cemerlang (iTECH): four progressive web apps for customers, admins, sales and delivery on MedusaJS and Next.js, with dealer pricing, digital warranty registration and Midtrans, Biteship and ERP integrations. *Currently in staging; company code, private.*
-- **Operations ERP** for PT Julindo, a transport and logistics company. *In development; client code, private.*
+<sub>Company and client code stays private. The cards link to the case studies on my portfolio.</sub>
 
-#### Public projects
+### 📂 Open source
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**portfolio-web-os**](https://github.com/gilangtech10/portfolio-web-os) | Interactive macOS-style portfolio with draggable windows, Dock, Spotlight and a working Terminal; iOS layout on phones; English and Indonesian. [Live](https://portfolio-web-os.vercel.app) | Next.js 16, TypeScript, Tailwind CSS |
-| [**budget-management**](https://github.com/gilangtech10/budget-management) | Dompetku, a mobile-first personal finance PWA: wallets, budgets, recurring transactions, debts. [Live demo](https://budget-management-swart.vercel.app) | Next.js 16, Drizzle ORM, PostgreSQL |
-| [**job-search-scraping**](https://github.com/gilangtech10/job-search-scraping) | LokerDesk: searches seven Indonesian job portals at once, archives results and matches vacancies to a CV. | Python, FastAPI, React |
-| [**cv-builder**](https://github.com/gilangtech10/cv-builder) | ATS-friendly CV builder with structured JSON data, three templates and PDF/DOCX export. | Next.js, shadcn/ui |
+<p>
+<a href="https://github.com/gilangtech10/portfolio-web-os"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-web-os-dark.svg"><img src="assets/card-portfolio-web-os-light.svg" width="49%" alt="GilangOS Portfolio: macOS-style portfolio"></picture></a>
+<a href="https://github.com/gilangtech10/budget-management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-budget-management-dark.svg"><img src="assets/card-budget-management-light.svg" width="49%" alt="Dompetku: personal finance PWA"></picture></a>
+</p>
+<p>
+<a href="https://github.com/gilangtech10/job-search-scraping"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-job-search-scraping-dark.svg"><img src="assets/card-job-search-scraping-light.svg" width="49%" alt="LokerDesk: job portal search and CV matching"></picture></a>
+<a href="https://github.com/gilangtech10/cv-builder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cv-builder-dark.svg"><img src="assets/card-cv-builder-light.svg" width="49%" alt="CV Builder: ATS-friendly CV builder"></picture></a>
+</p>
 
-#### Tech I use
+### 🧰 Toolbox
 
-- **Frontend:** TypeScript · React · Next.js · Tailwind CSS · shadcn/ui · PWA
-- **Backend:** Node.js · MedusaJS · REST APIs · WebSockets · Python (FastAPI)
-- **Data:** PostgreSQL · Redis · Prisma · Drizzle ORM · MySQL · Meilisearch
-- **Infrastructure:** Linux VPS · Nginx · PM2 · Cloudflare R2 · GitHub Actions
-- **Integrations:** Midtrans · Biteship · Resend · Google OAuth
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,py,fastapi,postgres,redis,prisma,nginx,linux,cloudflare,githubactions,vercel&perline=15" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Python, FastAPI, PostgreSQL, Redis, Prisma, Nginx, Linux, Cloudflare, GitHub Actions, Vercel">
+</p>
 
----
+Also: MedusaJS · Drizzle ORM · Better Auth · WebSockets · PWA · Midtrans · Biteship · Resend
 
-🎓 B.IT (S.Kom.), Universitas Bina Sarana Informatika · 📄 Two published papers, on headless commerce and client-side cryptography
+### 🧭 How I work
+
+- **Start from the real workflow.** Warranty desks, dispatchers and drivers already have a way of working. I map it before drawing a single table.
+- **Say what state it's in.** Prototype, staging and production mean different things. I label them honestly and don't claim numbers I haven't measured.
+- **Own the whole path.** Schema, API, interface, the Linux server it runs on and the fixes afterwards.
+
+<sub>🎓 B.IT (S.Kom.), Universitas Bina Sarana Informatika · 📄 Two published papers, on headless commerce and client-side cryptography</sub>
