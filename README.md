@@ -1,4 +1,4 @@
-<a href="https://portfolio-web-os.vercel.app"><img src="assets/header.svg" width="100%" alt="Gilang Ramadhan, Full-Stack Developer in Jakarta, Indonesia"></a>
+<a href="https://portfolio-web-os.vercel.app"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/header.svg" width="100%" alt="Gilang Ramadhan, Full-Stack Developer in Jakarta, Indonesia"></a>
 
 <p align="center">
   <a href="https://portfolio-web-os.vercel.app"><img src="https://img.shields.io/badge/Portfolio-GilangOS-0A84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
@@ -14,8 +14,8 @@ Before full-stack development I spent six years in IT, from computer technician 
 ### 🛠️ Currently building
 
 <p>
-<a href="https://portfolio-web-os.vercel.app/work/itech-commerce"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-itech-commerce-dark.svg"><img src="assets/card-itech-commerce-light.svg" width="49%" alt="iTECH Commerce: B2B2C headless commerce platform"></picture></a>
-<a href="https://portfolio-web-os.vercel.app/work/julindo-erp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-julindo-erp-dark.svg"><img src="assets/card-julindo-erp-light.svg" width="49%" alt="Julindo ERP: operations ERP for a logistics company"></picture></a>
+<a href="https://portfolio-web-os.vercel.app/work/itech-commerce"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-itech-commerce-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-itech-commerce-light.svg" width="49%" alt="iTECH Commerce: B2B2C headless commerce platform"></picture></a>
+<a href="https://portfolio-web-os.vercel.app/work/julindo-erp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-julindo-erp-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-julindo-erp-light.svg" width="49%" alt="Julindo ERP: operations ERP for a logistics company"></picture></a>
 </p>
 
 <sub>Company and client code stays private. The cards link to the case studies on my portfolio.</sub>
@@ -23,12 +23,12 @@ Before full-stack development I spent six years in IT, from computer technician 
 ### 📂 Open source
 
 <p>
-<a href="https://github.com/gilangtech10/portfolio-web-os"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-web-os-dark.svg"><img src="assets/card-portfolio-web-os-light.svg" width="49%" alt="GilangOS Portfolio: macOS-style portfolio"></picture></a>
-<a href="https://github.com/gilangtech10/budget-management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-budget-management-dark.svg"><img src="assets/card-budget-management-light.svg" width="49%" alt="Dompetku: personal finance PWA"></picture></a>
+<a href="https://github.com/gilangtech10/portfolio-web-os"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-portfolio-web-os-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-portfolio-web-os-light.svg" width="49%" alt="GilangOS Portfolio: macOS-style portfolio"></picture></a>
+<a href="https://github.com/gilangtech10/budget-management"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-budget-management-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-budget-management-light.svg" width="49%" alt="Dompetku: personal finance PWA"></picture></a>
 </p>
 <p>
-<a href="https://github.com/gilangtech10/job-search-scraping"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-job-search-scraping-dark.svg"><img src="assets/card-job-search-scraping-light.svg" width="49%" alt="LokerDesk: job portal search and CV matching"></picture></a>
-<a href="https://github.com/gilangtech10/cv-builder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cv-builder-dark.svg"><img src="assets/card-cv-builder-light.svg" width="49%" alt="CV Builder: ATS-friendly CV builder"></picture></a>
+<a href="https://github.com/gilangtech10/job-search-scraping"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-job-search-scraping-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-job-search-scraping-light.svg" width="49%" alt="LokerDesk: job portal search and CV matching"></picture></a>
+<a href="https://github.com/gilangtech10/cv-builder"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-cv-builder-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-cv-builder-light.svg" width="49%" alt="CV Builder: ATS-friendly CV builder"></picture></a>
 </p>
 
 ### 🧰 Toolbox
