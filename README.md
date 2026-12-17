@@ -24,11 +24,11 @@ Before moving into full-stack development I spent years in IT: computer technici
 
 #### Tech I use
 
-**Frontend:** TypeScript · React · Next.js · Tailwind CSS · shadcn/ui · PWA
-**Backend:** Node.js · MedusaJS · REST APIs · WebSockets · Python (FastAPI)
-**Data:** PostgreSQL · Redis · Prisma · Drizzle ORM · MySQL · Meilisearch
-**Infrastructure:** Linux VPS · Nginx · PM2 · Cloudflare R2 · GitHub Actions
-**Integrations:** Midtrans · Biteship · Resend · Google OAuth
+- **Frontend:** TypeScript · React · Next.js · Tailwind CSS · shadcn/ui · PWA
+- **Backend:** Node.js · MedusaJS · REST APIs · WebSockets · Python (FastAPI)
+- **Data:** PostgreSQL · Redis · Prisma · Drizzle ORM · MySQL · Meilisearch
+- **Infrastructure:** Linux VPS · Nginx · PM2 · Cloudflare R2 · GitHub Actions
+- **Integrations:** Midtrans · Biteship · Resend · Google OAuth
 
 ---
 
