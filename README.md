@@ -27,7 +27,7 @@ Before full-stack development I spent six years in IT, from computer technician 
 <a href="https://github.com/gilangtech10/budget-management"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-budget-management-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-budget-management-light.svg" width="49%" alt="Dompetku: personal finance PWA"></picture></a>
 </p>
 <p>
-<a href="https://github.com/gilangtech10/job-search-scraping"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-job-search-scraping-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-job-search-scraping-light.svg" width="49%" alt="LokerDesk: job portal search and CV matching"></picture></a>
+<a href="https://github.com/gilangtech10/cari-loker"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-cari-loker-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-cari-loker-light.svg" width="49%" alt="Cari Loker: job portal search and CV matching"></picture></a>
 <a href="https://github.com/gilangtech10/cv-builder"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-cv-builder-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-cv-builder-light.svg" width="49%" alt="CV Builder: ATS-friendly CV builder"></picture></a>
 </p>
 

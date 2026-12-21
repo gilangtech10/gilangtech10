@@ -1,7 +1,7 @@
 // Builds the SVG artwork for the profile README: the GilangOS terminal header and the project cards.
 // Run: node scripts/build-assets.mjs  (no dependencies)
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const OUT = new URL("../assets/", import.meta.url);
 mkdirSync(OUT, { recursive: true });
@@ -27,7 +27,7 @@ function header(frozen = false) {
     { cmd: "cat focus.txt", out: "Commerce platforms, ERP workflows and the Linux servers they run on." },
     {
       cmd: "ls ~/projects",
-      out: ["itech-commerce/", "julindo-erp/", "portfolio-web-os/", "dompetku/", "lokerdesk/"]
+      out: ["itech-commerce/", "julindo-erp/", "portfolio-web-os/", "dompetku/", "cari-loker/"]
         .map((p, k) => `<tspan fill="#64d2ff" font-weight="700"${k ? ' dx="16"' : ""}>${p}</tspan>`)
         .join(""),
     },
@@ -136,7 +136,7 @@ const projects = [
     chips: ["Next.js 16", "Drizzle ORM", "PostgreSQL"],
   },
   {
-    slug: "job-search-scraping", ink: "#FFB454", mono: "LD", name: "LokerDesk", kind: "Open source · job-search-scraping",
+    slug: "cari-loker", ink: "#FFB454", mono: "CL", name: "Cari Loker", kind: "Open source · cari-loker",
     status: "Open source", accent: ["#E8590C", "#FF9F0A"],
     desc: ["Searches seven Indonesian job portals at once,", "keeps an archive and matches vacancies to a CV."],
     chips: ["Python", "FastAPI", "React"],
@@ -148,6 +148,18 @@ const projects = [
     chips: ["Next.js", "shadcn/ui", "TypeScript"],
   },
 ];
+
+// Logos in assets/logos/<slug>.png are embedded, because an SVG shown as an image cannot load other files.
+// Projects without one keep their two-letter badge.
+function badge(p, c) {
+  const file = new URL(`logos/${p.slug}.png`, OUT);
+  if (!existsSync(file))
+    return `<rect x="28" y="26" width="54" height="54" rx="14" fill="url(#g)"/>
+    <text x="55" y="61" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">${esc(p.mono)}</text>`;
+  return `<clipPath id="logo"><rect x="28" y="26" width="54" height="54" rx="14"/></clipPath>
+    <image x="28" y="26" width="54" height="54" clip-path="url(#logo)" href="data:image/png;base64,${readFileSync(file).toString("base64")}"/>
+    <rect x="28.5" y="26.5" width="53" height="53" rx="13.5" fill="none" stroke="${c.border}"/>`;
+}
 
 function card(p, mode) {
   const c = THEMES[mode];
@@ -173,8 +185,7 @@ function card(p, mode) {
   <g font-family="${SANS}">
     <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="${c.bg}" stroke="${c.border}"/>
     <rect x="0" y="0" width="${W}" height="5" fill="url(#g)" clip-path="url(#shape)"/>
-    <rect x="28" y="26" width="54" height="54" rx="14" fill="url(#g)"/>
-    <text x="55" y="61" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">${esc(p.mono)}</text>
+    ${badge(p, c)}
     <text x="98" y="50" font-size="24" font-weight="700" fill="${c.title}">${esc(p.name)}</text>
     <text x="98" y="74" font-size="14.5" fill="${c.muted}">${esc(p.kind)}</text>
     <rect x="${W - 28 - statusW}" y="32" width="${statusW}" height="28" rx="14" fill="${a2}" fill-opacity="${mode === "dark" ? 0.2 : 0.12}"/>
