@@ -24,7 +24,7 @@ function header(frozen = false) {
   // Each step: a typed command, then its output.
   const steps = [
     { cmd: "whoami", out: `<tspan font-weight="700" fill="#ffffff">Gilang Ramadhan</tspan><tspan fill="#8b949e"> · </tspan>Full-Stack Developer<tspan fill="#8b949e"> · </tspan>Jakarta, Indonesia` },
-    { cmd: "cat focus.txt", out: "Commerce platforms, ERP workflows and the Linux servers they run on." },
+    { cmd: "cat focus.txt", out: "E-commerce platforms, ERP systems and the Linux servers they run on." },
     {
       cmd: "ls ~/projects",
       out: ["itech-commerce/", "julindo-erp/", "portfolio-web-os/", "dompetku/", "cari-loker/"]
@@ -114,37 +114,37 @@ const projects = [
   {
     slug: "itech-commerce", ink: "#79B0FF", mono: "iT", name: "iTECH Commerce", kind: "Company project · case study",
     status: "Staging", accent: ["#0A5FC8", "#3D8BFF"],
-    desc: ["B2B2C headless commerce: four PWAs for customers,", "admins, sales and delivery, with dealer pricing."],
+    desc: ["B2B2C commerce platform with four web apps for", "customers, admins, sales and delivery."],
     chips: ["MedusaJS", "Next.js", "PostgreSQL", "Redis"],
   },
   {
     slug: "julindo-erp", ink: "#ABA5FF", mono: "JL", name: "Julindo ERP", kind: "Client project · case study",
     status: "Staging", accent: ["#2C2676", "#5A50C8"],
-    desc: ["Operations ERP for a logistics company: orders,", "dispatch, drivers and live GPS tracking."],
+    desc: ["Logistics ERP covering orders, dispatch, driver", "trips and GPS tracking."],
     chips: ["Next.js", "PostgreSQL", "Prisma", "WebSockets"],
   },
   {
     slug: "portfolio-web-os", ink: "#6CB6FF", mono: "OS", name: "GilangOS Portfolio", kind: "Open source · portfolio-web-os",
     status: "Live", accent: ["#0A84FF", "#5E5CE6"],
-    desc: ["A portfolio that works like macOS: windows, Dock,", "Spotlight, a real Terminal and an iOS phone layout."],
+    desc: ["Interactive portfolio with a macOS-style desktop", "and an iOS-style phone layout, in two languages."],
     chips: ["Next.js 16", "TypeScript", "Tailwind CSS"],
   },
   {
     slug: "budget-management", ink: "#56D364", mono: "Rp", name: "Dompetku", kind: "Open source · budget-management",
     status: "Live demo", accent: ["#1F9D55", "#34C759"],
-    desc: ["Mobile-first personal finance PWA: wallets, budgets,", "recurring transactions and debt tracking."],
+    desc: ["Personal finance app for mobile: wallets, budgets,", "recurring transactions and debt tracking."],
     chips: ["Next.js 16", "Drizzle ORM", "PostgreSQL"],
   },
   {
     slug: "cari-loker", ink: "#FFB454", mono: "CL", name: "Cari Loker", kind: "Open source · cari-loker",
     status: "Open source", accent: ["#E8590C", "#FF9F0A"],
-    desc: ["Searches seven Indonesian job portals at once,", "keeps an archive and matches vacancies to a CV."],
+    desc: ["Searches seven Indonesian job portals, archives the", "results and matches vacancies to a CV."],
     chips: ["Python", "FastAPI", "React"],
   },
   {
     slug: "cv-builder", ink: "#D2A8FF", mono: "CV", name: "CV Builder", kind: "Open source · cv-builder",
     status: "Open source", accent: ["#8E44EC", "#BF5AF2"],
-    desc: ["ATS-friendly CV builder: JSON career data, live A4", "preview, three templates, PDF and DOCX export."],
+    desc: ["ATS-friendly CV builder with a live A4 preview,", "three templates, and PDF and DOCX export."],
     chips: ["Next.js", "shadcn/ui", "TypeScript"],
   },
 ];
