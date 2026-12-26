@@ -1,4 +1,4 @@
-// Builds the SVG artwork for the profile README: the GilangOS terminal header and the project cards.
+// Builds the SVG artwork for the profile README: the terminal header and the project cards.
 // Run: node scripts/build-assets.mjs  (no dependencies)
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -18,7 +18,7 @@ function header(frozen = false) {
   const win = { x: 190, y: 80, w: 900, h: 330 };
   const fs = 17, lh = 27, x0 = win.x + 34;
   const charW = fs * 0.6;
-  const prompt = "gilang@gilangos ~ %";
+  const prompt = "gilang@portfolio ~ %";
   const promptW = prompt.length * fs * 0.55; // lower bound, so the command never shows early
 
   // Each step: a typed command, then its output.
@@ -40,7 +40,7 @@ function header(frozen = false) {
     const keyTimes = values.map((_, k) => (k / n).toFixed(3));
     clips += `<clipPath id="c${i}"><rect x="${x0 + promptW + 4}" y="${y - fs - 4}" height="${lh + 4}" width="${frozen ? 2000 : 0}"><animate attributeName="width" begin="${t.toFixed(2)}s" dur="${(n * per).toFixed(2)}s" calcMode="discrete" values="${values.join(";")}" keyTimes="${keyTimes.join(";")}" fill="freeze"/></rect></clipPath>`;
     body += `<g opacity="${frozen ? 1 : 0}"><set attributeName="opacity" to="1" begin="${(t - 0.35).toFixed(2)}s" fill="freeze"/>
-      <text x="${x0}" y="${y}" class="m"><tspan fill="#30d158">gilang@gilangos</tspan><tspan fill="#c9d1d9"> ~ %</tspan></text>
+      <text x="${x0}" y="${y}" class="m"><tspan fill="#30d158">gilang@portfolio</tspan><tspan fill="#c9d1d9"> ~ %</tspan></text>
       <text x="${x0}" y="${y}" class="m" clip-path="url(#c${i})"><tspan fill="transparent">${prompt}</tspan><tspan fill="#ffffff"> ${esc(s.cmd)}</tspan></text></g>`;
     t += n * per + 0.3;
     body += `<g opacity="${frozen ? 1 : 0}"><animate attributeName="opacity" from="0" to="1" begin="${t.toFixed(2)}s" dur="0.35s" fill="freeze"/>
@@ -50,7 +50,7 @@ function header(frozen = false) {
   });
   // Final prompt with a blinking cursor.
   body += `<g opacity="${frozen ? 1 : 0}"><set attributeName="opacity" to="1" begin="${(t - 0.35).toFixed(2)}s" fill="freeze"/>
-    <text x="${x0}" y="${y}" class="m"><tspan fill="#30d158">gilang@gilangos</tspan><tspan fill="#c9d1d9"> ~ %</tspan></text>
+    <text x="${x0}" y="${y}" class="m"><tspan fill="#30d158">gilang@portfolio</tspan><tspan fill="#c9d1d9"> ~ %</tspan></text>
     <text x="${x0}" y="${y}" class="m"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" begin="${t.toFixed(2)}s" repeatCount="indefinite"/><tspan fill="transparent">${prompt}</tspan><tspan fill="#c9d1d9" dx="${charW * 0.6}">█</tspan></text></g>`;
 
   return `
@@ -81,10 +81,10 @@ function header(frozen = false) {
     <rect width="${W}" height="30" fill="#ffffff" fill-opacity="0.2"/>
     <g class="s" font-size="13.5" fill="#ffffff">
       <circle cx="24" cy="15" r="5" fill="#ffffff"/>
-      <text x="40" y="20" font-weight="700">GilangOS</text>
-      <text x="118" y="20" fill-opacity="0.92">Projects</text>
-      <text x="186" y="20" fill-opacity="0.92">Resume</text>
-      <text x="246" y="20" fill-opacity="0.92">Journal</text>
+      <text x="40" y="20" font-weight="700">Gilang Portfolio</text>
+      <text x="170" y="20" fill-opacity="0.92">Projects</text>
+      <text x="238" y="20" fill-opacity="0.92">Resume</text>
+      <text x="298" y="20" fill-opacity="0.92">Journal</text>
       <text x="${W - 20}" y="20" text-anchor="end" fill-opacity="0.92">Jakarta · GMT+7</text>
     </g>
 
@@ -97,7 +97,7 @@ function header(frozen = false) {
     <circle cx="${win.x + 22}" cy="${win.y + 20}" r="6.5" fill="#ff5f57"/>
     <circle cx="${win.x + 43}" cy="${win.y + 20}" r="6.5" fill="#febc2e"/>
     <circle cx="${win.x + 64}" cy="${win.y + 20}" r="6.5" fill="#28c840"/>
-    <text x="${win.x + win.w / 2}" y="${win.y + 25}" text-anchor="middle" class="s" font-size="13.5" font-weight="600" fill="#9aa0a6">gilang@gilangos: ~ (zsh)</text>
+    <text x="${win.x + win.w / 2}" y="${win.y + 25}" text-anchor="middle" class="s" font-size="13.5" font-weight="600" fill="#9aa0a6">gilang@portfolio: ~ (zsh)</text>
     ${body}
   </g>
 </svg>`;
@@ -124,7 +124,7 @@ const projects = [
     chips: ["Next.js", "PostgreSQL", "Prisma", "WebSockets"],
   },
   {
-    slug: "portfolio-web-os", ink: "#6CB6FF", mono: "OS", name: "GilangOS Portfolio", kind: "Open source · portfolio-web-os",
+    slug: "portfolio-web-os", ink: "#6CB6FF", mono: "GP", name: "Gilang Portfolio", kind: "Open source · portfolio-web-os",
     status: "Live", accent: ["#0A84FF", "#5E5CE6"],
     desc: ["Interactive portfolio with a macOS-style desktop", "and an iOS-style phone layout, in two languages."],
     chips: ["Next.js 16", "TypeScript", "Tailwind CSS"],

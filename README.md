@@ -1,7 +1,7 @@
 <a href="https://gilangrmdn.web.id"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/header.svg" width="100%" alt="Gilang Ramadhan, Full-Stack Developer in Jakarta, Indonesia"></a>
 
 <p align="center">
-  <a href="https://gilangrmdn.web.id"><img src="https://img.shields.io/badge/Portfolio-GilangOS-0A84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://gilangrmdn.web.id"><img src="https://img.shields.io/badge/Portfolio-View-0A84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/gilang-rmdnz"><img src="https://img.shields.io/badge/LinkedIn-gilang--rmdnz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gilangrmdn.tech@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-30D158?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://gilangrmdn.web.id/resume"><img src="https://img.shields.io/badge/Resume-View-6E7681?style=for-the-badge" alt="Resume"></a>
@@ -23,7 +23,7 @@ I have worked in IT since 2020, first as a computer technician and later as Head
 ### Open source
 
 <p>
-<a href="https://github.com/gilangtech10/portfolio-web-os"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-portfolio-web-os-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-portfolio-web-os-light.svg" width="49%" alt="GilangOS Portfolio: macOS-style portfolio"></picture></a>
+<a href="https://github.com/gilangtech10/portfolio-web-os"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-portfolio-web-os-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-portfolio-web-os-light.svg" width="49%" alt="Gilang Portfolio: macOS-style portfolio"></picture></a>
 <a href="https://github.com/gilangtech10/budget-management"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-budget-management-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-budget-management-light.svg" width="49%" alt="Dompetku: personal finance PWA"></picture></a>
 </p>
 <p>
