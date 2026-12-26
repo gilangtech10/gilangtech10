@@ -1,10 +1,10 @@
-<a href="https://portfolio-web-os.vercel.app"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/header.svg" width="100%" alt="Gilang Ramadhan, Full-Stack Developer in Jakarta, Indonesia"></a>
+<a href="https://gilangrmdn.web.id"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/header.svg" width="100%" alt="Gilang Ramadhan, Full-Stack Developer in Jakarta, Indonesia"></a>
 
 <p align="center">
-  <a href="https://portfolio-web-os.vercel.app"><img src="https://img.shields.io/badge/Portfolio-GilangOS-0A84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://gilangrmdn.web.id"><img src="https://img.shields.io/badge/Portfolio-GilangOS-0A84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/gilang-rmdnz"><img src="https://img.shields.io/badge/LinkedIn-gilang--rmdnz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gramadhan2511@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-30D158?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://portfolio-web-os.vercel.app/resume"><img src="https://img.shields.io/badge/Resume-View-6E7681?style=for-the-badge" alt="Resume"></a>
+  <a href="https://gilangrmdn.web.id/resume"><img src="https://img.shields.io/badge/Resume-View-6E7681?style=for-the-badge" alt="Resume"></a>
 </p>
 
 I am a full-stack developer based in Jakarta. At PT Inovasi Teknologi Cemerlang (iTECH) I develop the company's commerce platform, which is currently in staging. As a freelancer I am building an operations ERP for PT Julindo, a transport and logistics company.
@@ -14,8 +14,8 @@ I have worked in IT since 2020, first as a computer technician and later as Head
 ### Current projects
 
 <p>
-<a href="https://portfolio-web-os.vercel.app/work/itech-commerce"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-itech-commerce-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-itech-commerce-light.svg" width="49%" alt="iTECH Commerce: B2B2C commerce platform with four integrated web apps"></picture></a>
-<a href="https://portfolio-web-os.vercel.app/work/julindo-erp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-julindo-erp-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-julindo-erp-light.svg" width="49%" alt="Julindo ERP: logistics ERP for orders, dispatch, driver trips and GPS tracking"></picture></a>
+<a href="https://gilangrmdn.web.id/work/itech-commerce"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-itech-commerce-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-itech-commerce-light.svg" width="49%" alt="iTECH Commerce: B2B2C commerce platform with four integrated web apps"></picture></a>
+<a href="https://gilangrmdn.web.id/work/julindo-erp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-julindo-erp-dark.svg"><img src="https://raw.githubusercontent.com/gilangtech10/gilangtech10/main/assets/card-julindo-erp-light.svg" width="49%" alt="Julindo ERP: logistics ERP for orders, dispatch, driver trips and GPS tracking"></picture></a>
 </p>
 
 <sub>The source code of these systems belongs to the companies and is not public. The cards link to the case studies on my portfolio.</sub>
@@ -48,4 +48,4 @@ Also: MedusaJS · Drizzle ORM · Better Auth · WebSockets · PWA · Midtrans ·
 ### Education and research
 
 - Bachelor of Information Technology (S.Kom.), Universitas Bina Sarana Informatika, GPA 3.83 out of 4.00
-- Two [published papers](https://portfolio-web-os.vercel.app/research) on headless commerce and client-side cryptography
+- Two [published papers](https://gilangrmdn.web.id/research) on headless commerce and client-side cryptography
