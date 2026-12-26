@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://gilangrmdn.web.id"><img src="https://img.shields.io/badge/Portfolio-GilangOS-0A84FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/gilang-rmdnz"><img src="https://img.shields.io/badge/LinkedIn-gilang--rmdnz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:gramadhan2511@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-30D158?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:gilangrmdn.tech@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-30D158?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://gilangrmdn.web.id/resume"><img src="https://img.shields.io/badge/Resume-View-6E7681?style=for-the-badge" alt="Resume"></a>
 </p>
 
